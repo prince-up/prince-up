@@ -9,7 +9,7 @@
 
 # Prince Yadav
 
-### Founder, Anazk Technologies — building CodeNCommit
+### Founder, Codazk Technologies — building CodeNCommit
 
 I'm a builder first. Most of my time goes into shipping things people actually use, breaking them in production, and fixing them at 2am.
 
