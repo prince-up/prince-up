@@ -80,10 +80,18 @@ I learn by building, so there's usually a half-finished side project open in ano
   <img src="https://streak-stats.demolab.com/?user=prince-up&theme=tokyonight" />
 </p>
 
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <a href="https://github.com/prince-up">
+    <img src="https://github-trophies.vercel.app/?username=prince-up&theme=tokyonight&column=6&margin-w=10&margin-h=10" alt="GitHub Trophies" />
+  </a>
+</p>
+
 ---
 
 ### Reach out
 
-[Portfolio](https://prince-yadav.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/prince-yadav-4t/) · [Anazk](https://anazk.online/) · [CodeNCommit](https://codencommit.online)
+[Portfolio](https://prince-yadav.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/prince-yadav-4t/) · [Codazk](https://codazk.online/) · [CodeNCommit](https://codencommit.online)
 
 If you're a founder, recruiter, or just want to talk shop — my DMs are open.
